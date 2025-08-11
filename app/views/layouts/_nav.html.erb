@@ -1,0 +1,99 @@
+<nav class="nav-container" data-controller="mobile-nav nav-scroll" data-nav-scroll-offset-value="80">
+  <div class="nav-content">
+    <a href="<%= root_path%>" class="nav-logo hover:no-underline">DanceSoul</a>
+
+    <ul class="nav-menu desktop list-none m-0 p-0">
+      <li class="relative">
+        <a href="#about" 
+           data-nav-scroll-target="link" 
+           data-action="click->nav-scroll#scrollToSection"
+           class="hover:no-underline focus:outline-none">
+          О нас
+        </a>
+      </li>
+      <li class="relative">
+        <a href="#styles" 
+           data-nav-scroll-target="link" 
+           data-action="click->nav-scroll#scrollToSection"
+           class="hover:no-underline focus:outline-none">
+          Направления
+        </a>
+      </li>
+      <li class="relative">
+        <a href="#schedule" 
+           data-nav-scroll-target="link" 
+           data-action="click->nav-scroll#scrollToSection"
+           class="hover:no-underline focus:outline-none">
+          Расписание
+        </a>
+      </li>
+      <li class="relative">
+        <a href="#contact" 
+           data-nav-scroll-target="link" 
+           data-action="click->nav-scroll#scrollToSection"
+           class="hover:no-underline focus:outline-none">
+          Контакты
+        </a>
+      </li>
+      <li class="relative">
+        <a href="#faq" 
+           data-nav-scroll-target="link" 
+           data-action="click->nav-scroll#scrollToSection"
+           class="hover:no-underline focus:outline-none">
+          FAQ
+        </a>
+      </li>
+    </ul>
+
+    <button 
+      class="mobile-menu-btn border-0 bg-transparent cursor-pointer"
+      data-mobile-nav-target="button"
+      data-action="click->mobile-nav#toggle"
+      aria-label="Открыть меню">
+      <span class="bg-white"></span>
+      <span class="bg-white"></span>
+      <span class="bg-white"></span>
+    </button>
+  </div>
+
+  <div 
+    class="mobile-menu"
+    data-mobile-nav-target="menu"
+    data-action="click->mobile-nav#closeMenuOnLinkClick">
+    <a href="#about" 
+       style="--item-index: 0;" 
+       data-nav-scroll-target="link" 
+       data-action="click->nav-scroll#scrollToSection"
+       class="hover:no-underline focus:outline-none">
+      О нас
+    </a>
+    <a href="#styles" 
+       style="--item-index: 1;" 
+       data-nav-scroll-target="link" 
+       data-action="click->nav-scroll#scrollToSection"
+       class="hover:no-underline focus:outline-none">
+      Направления
+    </a>
+    <a href="#schedule" 
+       style="--item-index: 2;" 
+       data-nav-scroll-target="link" 
+       data-action="click->nav-scroll#scrollToSection"
+       class="hover:no-underline focus:outline-none">
+      Расписание
+    </a>
+    <a href="#contact" 
+       style="--item-index: 3;" 
+       data-nav-scroll-target="link" 
+       data-action="click->nav-scroll#scrollToSection"
+       class="hover:no-underline focus:outline-none">
+      Контакты
+    </a>
+    <a href="#faq" 
+       style="--item-index: 4;" 
+       data-nav-scroll-target="link" 
+       data-action="click->nav-scroll#scrollToSection"
+       class="hover:no-underline focus:outline-none">
+      FAQ
+    </a>
+  </div>
+</nav>

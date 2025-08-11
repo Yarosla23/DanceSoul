@@ -1,0 +1,20 @@
+<section class="min-h-screen flex items-center justify-center relative">
+  <div class="absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+    <video autoplay muted loop playsinline preload="metadata"
+      class="w-full h-full object-cover rounded-2xl shadow-xl">
+      <source src="<%= asset_path('IMG_9862.mp4') %>" type="video/mp4">
+    </video>
+  </div>
+
+  <div class="absolute inset-0 z-10 bg-gradient-to-r from-red-800/20 to-transparent pointer-events-none"></div>
+
+  <div class="relative z-20 text-center max-w-4xl px-8">
+    <h1 class="text-6xl md:text-7xl font-bold mb-6">
+      DanceSoul - танцуй душой
+    </h1>
+    <p class="text-xl md:text-2xl mb-8 text-neutral-400">Раскройте свой талант в танце</p>
+    <a href="#contact" class="inline-block bg-red-800 text-white px-8 py-4 rounded-full font-bold text-lg transition-all duration-300 hover:bg-transparent hover:text-red-800 border-2 border-red-800 hover:shadow-2xl hover:-translate-y-1">
+      Записаться на занятие
+    </a>
+  </div>
+</section>

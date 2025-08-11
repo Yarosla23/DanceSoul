@@ -1,0 +1,37 @@
+
+default: &default
+  adapter: postgresql
+  encoding: unicode
+  # For details on connection pooling, see Rails configuration guide
+  # https://guides.rubyonrails.org/configuring.html#database-pooling
+  username: dance_soul  # Replace with your actual username (e.g., dance_soul if created)
+  password: 1234
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+
+development:
+  <<: *default
+  database: dance_soul_development
+
+test:
+  <<: *default
+  database: dance_soul_test
+
+production:
+  primary: &primary_production
+    <<: *default
+    database: dance_soul_production
+    username: dance_soul
+    password: <%= ENV["DANCE_SOUL_DATABASE_PASSWORD"] %>
+  cache:
+    <<: *primary_production
+    database: dance_soul_production_cache
+    migrations_paths: db/cache_migrate
+  queue:
+    <<: *primary_production
+    database: dance_soul_production_queue
+    migrations_paths: db/queue_migrate
+  cable:
+    <<: *primary_production
+    database: dance_soul_production_cable
+    migrations_paths: db/cable_migrate

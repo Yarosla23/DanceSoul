@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+/* Navigation Styles */
+@import "./navigation.css";
+
+details[open] > summary.summary-active {
+    @apply bg-red-800;
+  }
+  
+  .faq-item > summary {
+    cursor: pointer;
+  }
+  
+  .faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  .faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+  }
+  
+  /* Опционально стиль открытого заголовка */
+  .faq-summary.open {
+    background-color: #991b1b; /* tailwind red-800 */
+  }
+  
