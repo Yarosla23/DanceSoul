@@ -4,9 +4,6 @@
 
 import { application } from "./application"
 
-import FaqController from "./faq_controller"
-application.register("faq", FaqController)
-
 import HelloController from "./hello_controller"
 application.register("hello", HelloController)
 
@@ -15,3 +12,9 @@ application.register("mobile-nav", MobileNavController)
 
 import NavScrollController from "./nav_scroll_controller"
 application.register("nav-scroll", NavScrollController)
+
+import SliderController from "./slider_controller"
+application.register("slider", SliderController)
+
+import ScrollyController from "./scrolly_controller"
+application.register("scrolly", ScrollyController)

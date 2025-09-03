@@ -1,6 +1,9 @@
 <nav class="nav-container" data-controller="mobile-nav nav-scroll" data-nav-scroll-offset-value="80">
   <div class="nav-content">
-    <a href="<%= root_path%>" class="nav-logo hover:no-underline">DanceSoul</a>
+  <div class="w-1/8 ">
+
+    <a href="<%= root_path%>" class="hover:no-underline"> <%= image_tag "logo.png", alt: "Мой логотип", class: "h-1/2 w-1/2 md:h-5/8 md:w-5/8" %></a>
+  </div>
 
     <ul class="nav-menu desktop list-none m-0 p-0">
       <li class="relative">

@@ -4,14 +4,23 @@ import { Controller } from "@hotwired/stimulus"
 export default class extends Controller {
   static targets = ["menu", "button"]
 
-  connect() {
-    this.isOpen = false
-    this.closeMenu()
-    
-    // Добавляем обработчики событий
-    document.addEventListener('click', this.clickOutside.bind(this))
-    document.addEventListener('keydown', this.handleKeydown.bind(this))
-  }
+connect() {
+  this.isOpen = false
+  this.closeMenu()
+
+  this.boundClickOutside = this.clickOutside.bind(this)
+  this.boundHandleKeydown = this.handleKeydown.bind(this)
+
+  document.addEventListener('click', this.boundClickOutside)
+  document.addEventListener('keydown', this.boundHandleKeydown)
+}
+
+disconnect() {
+  document.body.style.overflow = ""
+  document.removeEventListener('click', this.boundClickOutside)
+  document.removeEventListener('keydown', this.boundHandleKeydown)
+}
+
 
   toggle() {
     if (this.isOpen) {

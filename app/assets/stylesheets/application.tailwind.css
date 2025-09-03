@@ -1,7 +1,11 @@
 @import "tailwindcss";
 
-/* Navigation Styles */
+@import "swiper/css";
+@import "swiper/css/navigation";
+@import "swiper/css/pagination";
+
 @import "./navigation.css";
+@import "./scroller.css";
 
 details[open] > summary.summary-active {
     @apply bg-red-800;
@@ -21,9 +25,3 @@ details[open] > summary.summary-active {
     overflow: hidden;
     transition: max-height 0.3s ease;
   }
-  
-  /* Опционально стиль открытого заголовка */
-  .faq-summary.open {
-    background-color: #991b1b; /* tailwind red-800 */
-  }
-  

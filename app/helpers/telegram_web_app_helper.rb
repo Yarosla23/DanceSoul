@@ -1,0 +1,2 @@
+module TelegramWebAppHelper
+end
