@@ -1,0 +1,31 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: myapp_development
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  web:
+    build: .
+    command: bundle exec rails s -b 0.0.0.0
+    volumes:
+      - .:/app
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgres://postgres:password@db:5432/myapp_development
+      SECRET_KEY_BASE: "your_secret_key"
+      TELEGRAM_BOT_TOKEN: "ваш_токен"
+      WEBAPP_URL: "https://your-webapp-url.com"
+    depends_on:
+      - db
+
+volumes:
+  pgdata:

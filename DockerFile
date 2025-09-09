@@ -1,0 +1,26 @@
+# Используем официальный Ruby образ
+FROM ruby:3.2
+
+# Устанавливаем зависимости
+RUN apt-get update -qq && apt-get install -y nodejs postgresql-client yarn
+
+# Создаем директорию приложения
+WORKDIR /app
+
+# Копируем Gemfile и Gemfile.lock
+COPY Gemfile* ./
+
+# Устанавливаем гемы
+RUN bundle install
+
+# Копируем весь проект
+COPY . .
+
+# Прекомпилируем ассеты (если используется webpacker/sprockets)
+RUN bundle exec rails assets:precompile
+
+# Экспонируем порт
+EXPOSE 3000
+
+# Стартовый процесс
+CMD ["bundle", "exec", "puma", "-C", "config/puma.rb"]

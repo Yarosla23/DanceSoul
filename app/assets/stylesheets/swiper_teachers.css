@@ -1,0 +1,29 @@
+/* Общий стиль для кнопок навигации */
+.swiper-button-next,
+.swiper-button-prev {
+  @apply absolute top-1/2 z-50 flex items-center justify-center 
+         w-10 h-10 rounded-full cursor-pointer transition 
+         bg-black/80 text-red-600 -translate-y-1/2;
+}
+
+.swiper-button-next:after,
+.swiper-button-prev:after {
+  @apply text-red-600 font-bold text-xl;
+}
+
+/* Ховеры */
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+  @apply bg-black/95 scale-110 text-red-500;
+}
+
+/* Позиции */
+.swiper-button-next { @apply right-5; }
+.swiper-button-prev { @apply left-5; }
+
+/* Disabled */
+.swiper-button-next.swiper-button-disabled,
+.swiper-button-prev.swiper-button-disabled {
+  @apply opacity-35 cursor-not-allowed pointer-events-none;
+}
+

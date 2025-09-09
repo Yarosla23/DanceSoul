@@ -30,6 +30,10 @@ gem "solid_cache"
 gem "solid_queue"
 gem "solid_cable"
 
+gem "inline_svg"
+gem "telegram-bot"
+gem "dotenv-rails", groups: [ :development, :test ]
+
 # Reduces boot times through caching; required in config/boot.rb
 gem "bootsnap", require: false
 
@@ -41,6 +45,8 @@ gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 # gem "image_processing", "~> 1.2"
+
+
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -56,6 +62,8 @@ end
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
+  gem "guard"
+  gem "guard-livereload", require: false
 end
 
 group :test do
