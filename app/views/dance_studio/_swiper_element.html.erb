@@ -1,0 +1,20 @@
+<section class="py-20 bg-red-950">
+  <div class="max-w-6xl mx-auto px-8">
+    <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Наши преподаватели</h2>
+    <div data-controller="slider" class="swiper w-full max-w-4xl mx-auto relative">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <%= image_tag "yana.jpg", class: "w-full h-auto rounded-xl shadow" %>
+        </div>
+        <div class="swiper-slide">
+          <%= image_tag "dima.jpg", class: "w-full h-auto rounded-xl shadow" %>
+        </div>
+      </div>
+
+      
+    <div data-slider-target="next" class="swiper-button-next"></div>
+    <div data-slider-target="prev" class="swiper-button-prev"></div>
+    <div data-slider-target="pagination" class="swiper-pagination"></div>
+    </div>
+  </div>
+</section>

@@ -15,11 +15,20 @@
     <link rel="apple-touch-icon" href="/icon.png">
 
     <%= stylesheet_link_tag "application", "data-turbo-track": "reload" %>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Tenor+Sans:wght@400&display=swap&subset=cyrillic-ext" rel="stylesheet">
+
+
+
     <%= javascript_include_tag "application", "data-turbo-track": "reload", type: "module" %>
   </head>
 
-  <body class="bg-black text-white overflow-x-hidden">
+  <body class="font-tenor-sans bg-black text-white overflow-x-hidden">
     <%= render "layouts/nav" %>
+
     <%= yield %>
+
+    <%= render "layouts/footer" %>
   </body>
 </html>

@@ -7,9 +7,9 @@ module.exports = {
     ],
     theme: {
       extend: {
-        fontFamily: {
-          dance: ['"Dancing Script"', 'cursive'],
-        },
+       fontFamily: {
+        montserrat: ["Сormorant", "sans-serif"],
+      },
       },
     },
     plugins: [],
