@@ -1,63 +1,121 @@
-<section id="styles" class="section py-20" style="background-color:#1f1f1f;">
-    <div class="running-text absolute top-1/2 left-0 w-full whitespace-nowrap text-red-900 opacity-20 select-none pointer-events-none" aria-hidden="true">
-        DANSOUL — DANSOUL — DANSOUL — DANSOUL — DANSOUL — DANSOUL — DANSOUL — DANSOUL — DANSOUL — DANSOUL —
-    </div>
-    <div class="max-w-6xl mx-auto px-8 relative z-10">
-        <h2 class="text-4xl md:text-5xl font-bold text-center mb-16 text-white">Направления танца</h2>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-            <!-- Карточка 1: вертикальная высокая -->
-            <div class="h-80 rounded-2xl overflow-hidden relative transition-transform duration-300 hover:scale-105">
-                <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=800&q=80" 
-                     alt="Современный танец" class="w-full h-full object-cover">
-                <div class="absolute bottom-0 w-full bg-red-900/70 text-white p-4 font-semibold text-center">
-                    Современный танец
-                </div>
-            </div>
+<section id="styles" class="section py-14">
 
-            <!-- Карточка 2: горизонтальная -->
-            <div class="h-64 md:col-span-2 rounded-2xl overflow-hidden relative transition-transform duration-300 hover:scale-105">
-                <img src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=800&q=80" 
-                     alt="Хип-хоп" class="w-full h-full object-cover">
-                <div class="absolute bottom-0 w-full bg-red-900/70 text-white p-4 font-semibold text-center">
-                    Хип-хоп
-                </div>
-            </div>
+   <div class="max-w-5xl mx-auto relative z-10">
+      <div class="text-center">
+         <div class="inline-block mb-6">
+               <span class="text-sm font-light tracking-widest text-white/60 uppercase">Dance Styles</span>
+         </div>
+         <h2 class="text-5xl md:text-7xl font-thin text-white mb-6 tracking-tight">
+            <span class="bg-gradient-to-r from-white via-gray-200 to-white bg-clip-text">
+               Направления
+            </span>
+         </h2>
+         <div class="mt-10 mb-15 w-32 h-px bg-gradient-to-r from-transparent via-white/30 to-transparent mx-auto"></div>
+      </div>
+      
+      <!-- Luxury сетка - 5 карточек -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+         <!-- Главная карточка - Contemporary (занимает 2 колонки) -->
+         <div class="group md:col-span-2 h-80 lg:h-96 rounded-2xl overflow-hidden relative transition-all duration-700 hover:scale-[1.02] hover:shadow-2xl hover:shadow-white/10">
+               <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent z-10"></div>
+               <img src="https://images.unsplash.com/photo-1508700929628-666bc8bd84ea?auto=format&fit=crop&w=1200&q=80" 
+                  alt="Contemporary Dance" 
+                  class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+               
+               <!-- Luxury overlay -->
+               <div class="absolute inset-0 bg-gradient-to-br from-white/5 via-transparent to-black/20 z-20"></div>
+               
+               <div class="absolute bottom-0 left-0 right-0 p-8 z-30">
+                  <div class="mb-4">
+                     <span class="text-xs font-light tracking-widest text-white/70 uppercase">Featured</span>
+                  </div>
+                  <h3 class="text-3xl font-light text-white mb-3 tracking-wide">
+                     Hip-Hop Girly
+                  </h3>
+                  <p class="text-white/80 text-sm font-light leading-relaxed max-w-md">
+                     Современный танец, выражающий эмоции через движение
+                  </p>
+                  <div class="mt-6 w-16 h-px bg-white/40"></div>
+               </div>
+               
+               <!-- Luxury shimmer effect -->
+               <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1500"></div>
+         </div>
 
-            <!-- Карточка 3: вертикальная высокая -->
-            <div class="h-80 rounded-2xl overflow-hidden relative transition-transform duration-300 hover:scale-105">
-                <img src="https://images.unsplash.com/photo-1518606374515-50b180f5b8a3?auto=format&fit=crop&w=800&q=80" 
-                     alt="Латино" class="w-full h-full object-cover">
-                <div class="absolute bottom-0 w-full bg-red-900/70 text-white p-4 font-semibold text-center">
-                    Латино
-                </div>
-            </div>
+         <!-- Hip-Hop карточка -->
+         <div class="group h-80 lg:h-96 rounded-2xl overflow-hidden relative transition-all duration-700 hover:scale-[1.02] hover:shadow-2xl hover:shadow-white/10">
+               <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent z-10"></div>
+               <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" 
+                  alt="Hip-Hop" 
+                  class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+               
+               <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                  <h3 class="text-xl font-light text-white mb-2 tracking-wide">
+                     Hip-Hop
+                  </h3>
+                  <div class="w-12 h-px bg-white/40"></div>
+               </div>
+               
+               <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1500"></div>
+         </div>
 
-            <!-- Карточка 4: обычная -->
-            <div class="h-64 rounded-2xl overflow-hidden relative transition-transform duration-300 hover:scale-105">
-                <img src="https://images.unsplash.com/photo-1584467735873-f0b2e9e9e5f6?auto=format&fit=crop&w=800&q=80" 
-                     alt="Классический балет" class="w-full h-full object-cover">
-                <div class="absolute bottom-0 w-full bg-red-900/70 text-white p-4 font-semibold text-center">
-                    Классический балет
-                </div>
-            </div>
+         <!-- Ballet карточка -->
+         <div class="group h-80 lg:h-96 rounded-2xl overflow-hidden relative transition-all duration-700 hover:scale-[1.02] hover:shadow-2xl hover:shadow-white/10">
+               <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent z-10"></div>
+               <img src="https://images.unsplash.com/photo-1547036967-23d11aacaee0?auto=format&fit=crop&w=800&q=80" 
+                  alt="Ballet" 
+                  class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+               
+               <div class="absolute bottom-0 left-0 right-0 p-6 z-20">
+                  <h3 class="text-xl font-light text-white mb-2 tracking-wide">
+                     Индивидуальные занятия
+                  </h3>
+                  <div class="w-12 h-px bg-white/40"></div>
+               </div>
+               
+               <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1500"></div>
+         </div>
 
-            <!-- Карточка 5: горизонтальная -->
-            <div class="h-64 md:col-span-2 rounded-2xl overflow-hidden relative transition-transform duration-300 hover:scale-105">
-                <img src="https://images.unsplash.com/photo-1598286801677-9ff09420e2f2?auto=format&fit=crop&w=800&q=80" 
-                     alt="Стрип-пластика" class="w-full h-full object-cover">
-                <div class="absolute bottom-0 w-full bg-red-900/70 text-white p-4 font-semibold text-center">
-                    Стрип-пластика
-                </div>
-            </div>
 
-            <!-- Карточка 6: обычная -->
-            <div class="h-64 rounded-2xl overflow-hidden relative transition-transform duration-300 hover:scale-105">
-                <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=80" 
-                     alt="Детские группы" class="w-full h-full object-cover">
-                <div class="absolute bottom-0 w-full bg-red-900/70 text-white p-4 font-semibold text-center">
-                    Детские группы
-                </div>
-            </div>
-        </div>
-    </div>
+
+         <!-- Kids карточка (занимает 2 колонки) -->
+         <div class="group md:col-span-2 h-80 lg:h-96 rounded-2xl overflow-hidden relative transition-all duration-700 hover:scale-[1.02] hover:shadow-2xl hover:shadow-white/10">
+               <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-transparent to-transparent z-10"></div>
+               <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?auto=format&fit=crop&w=1200&q=80" 
+                  alt="Kids Classes" 
+                  class="w-full h-full object-cover transition-transform duration-1000 group-hover:scale-105">
+               
+               <div class="absolute bottom-0 left-0 right-0 p-8 z-20">
+                  <div class="mb-4">
+                     <span class="text-xs font-light tracking-widest text-white/70 uppercase">Special Program</span>
+                  </div>
+                  <h3 class="text-2xl font-light text-white mb-2 tracking-wide">
+                     Hip-Hop Mix
+                  </h3>
+                  <p class="text-white/80 text-sm font-light leading-relaxed max-w-md">
+                     Развиваем творческие способности детей через танец
+                  </p>
+                  <div class="mt-4 w-16 h-px bg-white/40"></div>
+               </div>
+               
+               <div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/5 to-transparent transform -skew-x-12 -translate-x-full group-hover:translate-x-full transition-transform duration-1500"></div>
+         </div>
+      </div>
+      
+      <!-- Luxury CTA секция -->
+      <div class="text-center mt-20">
+         <div class="inline-block px-8 py-4 border border-white/20 rounded-full hover:border-white/40 transition-all duration-500 cursor-pointer group">
+               <span class="text-white/80 text-sm font-light tracking-widest uppercase group-hover:text-white transition-colors duration-300">
+                  Все направления
+               </span>
+         </div>
+      </div>
+   </div>
 </section>
+
+<style>
+@keyframes scroll {
+   0% { transform: translateX(100%); }
+   100% { transform: translateX(-100%); }
+}
+</style>

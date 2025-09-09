@@ -1,0 +1,20 @@
+<div class="mt-100">
+    <h1>Привет из WebApp 🚀</h1>
+    <p id="user"></p>
+
+    <script>
+      let tg = window.Telegram.WebApp;
+      tg.expand(); // разворачивает на весь экран
+
+      document.getElementById("user").innerText =
+        "Привет, " + tg.initDataUnsafe?.user?.first_name;
+
+      // кнопка подтверждения
+      tg.MainButton.text = "Отправить данные";
+      tg.MainButton.show();
+
+      tg.MainButton.onClick(function() {
+        tg.sendData(JSON.stringify({ action: "confirm", time: Date.now() }));
+      });
+    </script>
+</div>

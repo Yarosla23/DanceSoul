@@ -1,20 +1,24 @@
-<section class="py-20 bg-red-950">
-  <div class="max-w-6xl mx-auto px-8">
-    <h2 class="text-4xl md:text-5xl font-bold text-center mb-16">Наши преподаватели</h2>
-    <div data-controller="slider" class="swiper w-full max-w-4xl mx-auto relative">
-      <div class="swiper-wrapper">
-        <div class="swiper-slide">
-          <%= image_tag "yana.jpg", class: "w-full h-auto rounded-xl shadow" %>
-        </div>
-        <div class="swiper-slide">
-          <%= image_tag "dima.jpg", class: "w-full h-auto rounded-xl shadow" %>
-        </div>
-      </div>
+<section id="teachers" class="py-4 px-4 mx-auto h-screen w-full relative flex items-center justify-center">
 
-      
+  <!-- Фоновая картинка -->
+  <div class="absolute inset-0 w-full h-full">
+    <%= image_tag 'graffiti.png', class: 'w-full h-full object-cover filter brightness-75' %>
+    <!-- Красный фильтр поверх картинки -->
+    <div class="absolute inset-0 bg-red-950 opacity-90 pointer-events-none"></div>
+  </div>
+
+  <!-- Контент слайдера поверх фона -->
+  <div data-controller="slider" class="swiper w-full max-w-2xl flex items-center justify-center relative z-10">
+    <div class="swiper-wrapper flex items-center">
+      <div class="swiper-slide flex items-center justify-center">
+        <%= image_tag "yana.jpg", class:"rounded-xl object-contain h-[80vh] w-auto" %>
+      </div>
+      <div class="swiper-slide flex items-center justify-center">
+        <%= image_tag "dima.jpg", class:"rounded-xl object-contain h-[80vh] w-auto" %>
+      </div>
+    </div>
+
     <div data-slider-target="next" class="swiper-button-next"></div>
     <div data-slider-target="prev" class="swiper-button-prev"></div>
-    <div data-slider-target="pagination" class="swiper-pagination"></div>
-    </div>
   </div>
 </section>
